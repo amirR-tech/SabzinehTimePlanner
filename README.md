@@ -39,7 +39,7 @@
 
 ### Getting started
 
-1. Download or copy `sabzineh_planner.html`.
+1. Download or copy `index.html`.
 2. Open the HTML file in a modern web browser.
 3. Start adding tasks or choose a focus-timer preset.
 
@@ -97,7 +97,7 @@ Sabzineh saves its data in the browser's local storage on the device where it is
 
 ### راه‌اندازی
 
-۱. فایل `sabzineh_planner.html` را دانلود یا کپی کنید.  
+۱. فایل `index.html` را دانلود یا کپی کنید.  
 ۲. فایل HTML را با یک مرورگر وب به‌روز باز کنید.  
 ۳. کارهای خود را اضافه کنید یا یکی از زمان‌های آماده تایمر تمرکز را انتخاب کنید.
 
